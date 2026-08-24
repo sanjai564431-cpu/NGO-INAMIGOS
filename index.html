@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos Foundation | Empowering Lives Together</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Poppins & Inter -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">InAmigos<span>.</span></div>
+            <nav class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#impact">Our Impact</a>
+                <a href="#campaigns">Campaigns</a>
+                <a href="#volunteer">Volunteer</a>
+            </nav>
+            <a href="#hero" class="btn btn-primary nav-cta">Donate Now</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO & EXPRESS DONATION SECTION -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">Figma Feature 1: Hero & Action Hub</span>
+                <h1>Empowering Lives Through Collective Action</h1>
+                <p>We bridge the gap between intent and impact. Join our mission to provide education, meals, and sustainable healthcare to communities in need.</p>
+            </div>
+            
+            <!-- Express Donation Card -->
+            <div class="donation-card">
+                <h3>Express Donation Card</h3>
+                <p class="card-desc">Select an amount to fund live operations immediately.</p>
+                <div class="amount-grid">
+                    <button class="amt-btn active" data-amount="500">₹500</button>
+                    <button class="amt-btn" data-amount="1500">₹1,500</button>
+                    <button class="amt-btn" data-amount="5000">₹5,000</button>
+                    <input type="number" id="custom-amount" placeholder="Custom (₹)" min="100">
+                </div>
+                <button class="btn btn-primary btn-block" id="donate-submit">Proceed to Secure Donation (₹500)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LIVE IMPACT TRACKER -->
+    <section id="impact" class="impact-section">
+        <div class="section-header">
+            <span class="badge">Figma Feature 2: Live Impact Showcase</span>
+            <h2>Our Verified Footprint</h2>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="counter" data-target="10000">0</div>
+                <p>Nutritious Meals Served</p>
+            </div>
+            <div class="stat-card">
+                <div class="counter" data-target="5000">0</div>
+                <p>Children Educated</p>
+            </div>
+            <div class="stat-card">
+                <div class="counter" data-target="2500000">0</div>
+                <p>Funds Deployed (₹)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CAMPAIGNS & VOLUNTEER HUB -->
+    <section id="campaigns" class="campaigns-volunteer-section">
+        <div class="cv-container">
+            
+            <!-- Campaigns Gallery -->
+            <div class="campaigns-side">
+                <span class="badge">Figma Feature 3: Campaign Urgency Progress Bars</span>
+                <h2>Active Urgent Fundraisers</h2>
+                
+                <div class="campaign-card">
+                    <h4>Mission Rural Education 2026</h4>
+                    <p>Providing basic infrastructure, books, and digital tabs to 15 village schools.</p>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 75%;"></div>
+                    </div>
+                    <div class="progress-meta">
+                        <span><strong>75%</strong> Raised</span>
+                        <span>Goal: ₹5,00,000</span>
+                    </div>
+                </div>
+
+                <div class="campaign-card">
+                    <h4>Emergency Winter Relief Drive</h4>
+                    <p>Distributing warm blankets and kits to vulnerable roadside shelters.</p>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 40%;"></div>
+                    </div>
+                    <div class="progress-meta">
+                        <span><strong>40%</strong> Raised</span>
+                        <span>Goal: ₹2,00,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fast-Track Volunteer Form -->
+            <div class="volunteer-side" id="volunteer">
+                <span class="badge">Figma Feature 4: Fast-Track Volunteer Form</span>
+                <h2>Join the Community</h2>
+                <p>Lend your professional skills, time, or network to fast-track operational growth.</p>
+                
+                <form id="volunteer-form" class="v-form">
+                    <div class="form-group">
+                        <label for="v-name">Full Name</label>
+                        <input type="text" id="v-name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="v-email">Email Address</label>
+                        <input type="email" id="v-email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="v-skill">Primary Core Skill</label>
+                        <select id="v-skill" required>
+                            <option value="">Select your skill</option>
+                            <option value="uiux">UI/UX Design & Tech</option>
+                            <option value="content">Content & Marketing</option>
+                            <option value="ground">On-ground Operations</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-secondary btn-block">Submit Application</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. TRUST & TRANSPARENCY -->
+    <section class="transparency-section">
+        <div class="section-header">
+            <span class="badge">Figma Feature 5: Financial Transparency Blueprint</span>
+            <h2>Where Do Your Contributions Go?</h2>
+            <p>We maintain near-zero overhead structures. Every penny is fully tracked and audited publicly.</p>
+        </div>
+        
+        <div class="transparency-container">
+            <!-- Visual Representation of CSS Chart Layout -->
+            <div class="chart-display">
+                <div class="pie-donut">
+                    <span class="pie-center">85%<br><small>Direct Impact</small></span>
+                </div>
+                <div class="chart-legend">
+                    <div class="legend-item"><span class="color-box primary"></span> 85% Ground Programs & Logistics</div>
+                    <div class="legend-item"><span class="color-box secondary"></span> 10% Administration & Platform Tech</div>
+                    <div class="legend-item"><span class="color-box accent"></span> 5% Emergency Reserve Allocation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 InAmigos Foundation. Built for UI/UX Structural Validation Task.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

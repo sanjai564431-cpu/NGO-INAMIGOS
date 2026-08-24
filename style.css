@@ -1,0 +1,402 @@
+/* --- DESIGN SYSTEM SETTINGS --- */
+:root {
+    --primary-color: #10B981;    /* Emerald Green for CTA actions */
+    --secondary-color: #F59E0B;  /* Warm Orange for urgency actions */
+    --dark-bg: #1E293B;         /* Navy dark variant text */
+    --light-bg: #F8FAFC;        /* Cool off-white background */
+    --white: #FFFFFF;
+    --text-muted: #64748B;
+    --border-radius-sm: 8px;
+    --border-radius-lg: 12px;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --transition: all 0.3s ease;
+}
+
+/* --- RESET & GLOBAL STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--light-bg);
+    color: var(--dark-bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+}
+
+.badge {
+    display: inline-block;
+    background: #E2E8F0;
+    color: #475569;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+/* --- COMPONENT BUTTONS --- */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: var(--border-radius-sm);
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: #059669;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: #D97706;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* --- 1. NAVIGATION BAR --- */
+.navbar {
+    background-color: var(--white);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-bg);
+    margin-right: 1.5rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* --- 2. HERO & EXPRESS DONATION --- */
+.hero-section {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, #EFF6FF 0%, #F0FDF4 100%);
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+@media(max-width: 768px) {
+    .hero-container { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.donation-card {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.card-desc {
+    font-size: 0.9rem;
+    margin-top: -0.5rem;
+}
+
+.amount-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.amt-btn {
+    background-color: var(--light-bg);
+    border: 2px solid transparent;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.amt-btn.active {
+    border-color: var(--primary-color);
+    background-color: #E6F4EA;
+    color: var(--primary-color);
+}
+
+.amount-grid input {
+    grid-column: span 2;
+    padding: 0.75rem;
+    border: 2px solid #E2E8F0;
+    border-radius: var(--border-radius-sm);
+    font-size: 1rem;
+    outline: none;
+}
+
+.amount-grid input:focus {
+    border-color: var(--primary-color);
+}
+
+/* --- 3. LIVE IMPACT TRACKER --- */
+.impact-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 3rem auto;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+@media(max-width: 768px) {
+    .stats-grid { grid-template-columns: 1fr; }
+}
+
+.stat-card {
+    background-color: var(--white);
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.01);
+}
+
+.counter {
+    font-size: 3rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+/* --- 4. CAMPAIGNS & VOLUNTEER HUB --- */
+.campaigns-volunteer-section {
+    background-color: var(--white);
+    padding: 5rem 2rem;
+}
+
+.cv-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 4rem;
+}
+
+@media(max-width: 992px) {
+    .cv-container { grid-template-columns: 1fr; gap: 3rem; }
+}
+
+.campaign-card {
+    background-color: var(--light-bg);
+    padding: 1.5rem;
+    border-radius: var(--border-radius-lg);
+    margin-bottom: 1.5rem;
+}
+
+.progress-container {
+    background-color: #E2E8F0;
+    height: 10px;
+    border-radius: 50px;
+    overflow: hidden;
+    margin: 1rem 0 0.5rem 0;
+}
+
+.progress-bar {
+    background-color: var(--secondary-color);
+    height: 100%;
+}
+
+.progress-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.volunteer-side {
+    background-color: var(--light-bg);
+    padding: 2.5rem;
+    border-radius: var(--border-radius-lg);
+    height: fit-content;
+}
+
+.v-form .form-group {
+    margin-bottom: 1.25rem;
+}
+
+.v-form label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.v-form input, .v-form select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #E2E8F0;
+    border-radius: var(--border-radius-sm);
+    font-size: 1rem;
+    outline: none;
+}
+
+.v-form input:focus, .v-form select:focus {
+    border-color: var(--secondary-color);
+}
+
+/* --- 5. TRUST & TRANSPARENCY --- */
+.transparency-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+}
+
+.chart-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    background-color: var(--white);
+    padding: 3rem;
+    border-radius: var(--border-radius-lg);
+}
+
+@media(max-width: 768px) {
+    .chart-display { flex-direction: column; gap: 2rem; text-align: center; }
+}
+
+.pie-donut {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: conic-gradient(var(--primary-color) 0% 85%, var(--secondary-color) 85% 95%, #EF4444 95% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pie-center {
+    width: 140px;
+    height: 140px;
+    background-color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.pie-center small {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.chart-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.color-box {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    margin-right: 12px;
+    display: inline-block;
+}
+
+.color-box.primary { background-color: var(--primary-color); }
+.color-box.secondary { background-color: var(--secondary-color); }
+.color-box.accent { background-color: #EF4444; }
+
+/* --- FOOTER --- */
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--dark-bg);
+    color: #94A3B8;
+    font-size: 0.9rem;
+}
